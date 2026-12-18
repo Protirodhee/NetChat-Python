@@ -1,0 +1,15 @@
+# NetworkChat - Client Server Chat & File Sharing Application
+# Computer Networks Subject Project Dependencies
+
+# The core project runs completely using the Python 3 Standard Library:
+# - socket (TCP/IP socket programming)
+# - threading (Concurrent multi-client handling)
+# - sqlite3 (Database persistence for users, messages, and files)
+# - hashlib (PBKDF2-HMAC-SHA256 password security)
+# - json (Structured application-layer protocol)
+# - struct (Binary length-prefixed packet framing: '!I')
+# - tkinter (Cross-platform modern desktop GUI)
+
+# Optional dependencies for enhanced styling & modern widgets:
+customtkinter>=5.2.0
+Pillow>=10.0.0

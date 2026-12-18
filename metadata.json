@@ -1,0 +1,6 @@
+{
+  "name": "NetworkChat – Client Server Chat & File Sharing Application",
+  "description": "A complete, functional TCP/IP Client–Server Chat and File Sharing Application built with Python socket programming, multithreading, SQLite, and custom framed protocol.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
